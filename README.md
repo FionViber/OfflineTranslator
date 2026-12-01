@@ -1,6 +1,6 @@
 # FionViber Offline Translator
 
-[GitHub Pages](https://fionviber.github.io/OfflineTranslator/) · [Cloudflare Pages](https://fionviber-translation-models.pages.dev/)
+[Cloudflare Pages](https://fionviber-translation-models.pages.dev/)
 
 Translate text on your device using Bergamot and Mozilla Firefox translation models. The interface is available in English, Simplified Chinese and Traditional Chinese.
 
